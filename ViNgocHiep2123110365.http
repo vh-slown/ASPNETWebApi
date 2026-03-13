@@ -1,0 +1,6 @@
+@ViNgocHiep2123110365_HostAddress = http://localhost:5229
+
+GET {{ViNgocHiep2123110365_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
